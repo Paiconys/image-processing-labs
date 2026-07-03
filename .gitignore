@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# MATLAB / Octave temp
+octave-workspace
+*.asv
+
+# Compiled binaries (rebuild from source)
+main
+*.o
+*.out
+*.exe
+
+# IDE / OS junk
+.idea/
+.vscode/
+.DS_Store
+.directory
+*.swp
+*~
